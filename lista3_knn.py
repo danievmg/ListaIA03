@@ -1,7 +1,4 @@
-# Lista 3 - KNN (K-Nearest Neighbors)
-# Disciplina: Machine Learning
-# Aluno: [Seu Nome]
-
+#Daniel Cristiano
 # importando as bibliotecas
 import pandas as pd
 import numpy as np
